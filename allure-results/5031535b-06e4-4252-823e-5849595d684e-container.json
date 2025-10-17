@@ -1,0 +1,1 @@
+{"uuid": "aa1d36dd-a8c1-478b-afed-6b18ab28eabd", "children": ["f027d415-aa1d-4daa-928f-f2b22d6b34bf"], "befores": [{"name": "second_fixture", "status": "passed", "start": 1760654477312, "stop": 1760654477312}], "afters": [{"name": "second_fixture::0", "status": "passed", "start": 1760654562128, "stop": 1760654562128}], "start": 1760654477312, "stop": 1760654562128}
